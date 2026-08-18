@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a href="#home" class="navbar-brand fw-bold">Alexis Tan</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto fw-bold">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#whatido" class="nav-link">What I Do</a></li>
+                    <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="bg-primary" id="home">
+            <div class="container py-5">
+                <div class="row gy-5 justify-content-evenly align-items-center">
+                    <div class="col-lg-4 col-md-6"><img src="images/avatar.png" alt="" class="img-fluid rounded-circle"></div>
+                    <div class="col-lg-4 col-md-6 text-white text-md-start text-center">
+                        <h1 class="fs-1 fw-bold">Hi, I'm Alexis Tan</h1>
+                        <p class="fs-6">Full-Stack Developer passionate about creating seamless web experiences</p>
+                        <button class="btn btn-warning text-white" type="button">View My Work</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="whatido">
+            <div class="container py-5 text-center">
+                <h2 class="fs-2 fw-bold">What I Do</h2>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <i class="bi bi-code-slash display-1 text-info"></i>
+                        <h3>Web Development</h3>
+                        <p>Creating robust and scalable web applications using modern technologies.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="bi bi-laptop display-1 text-info"></i>
+                        <h3>Responsive Design</h3>
+                        <p>Crafting beautiful, responsive interfaces that work on any device.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="bi bi-database display-1 text-info"></i>
+                        <h3>Database Management</h3>
+                        <p>Designing and optimizing database structures for efficient data handling.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-light" id="portfolio">
+            <div class="container py-5">
+                <h2 class="fs-2 fw-bold text-center">My Portfolio</h2>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <img src="images/portfolio-1.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col-md-6">
+                        <div class="row g-3">
+                            <div class="col-6"><img src="images/portfolio-2.png" alt="" class="img-fluid"></div>
+                            <div class="col-6"><img src="images/portfolio-3.png" alt="" class="img-fluid"></div>
+                            <div class="col-6"><img src="images/portfolio-4.png" alt="" class="img-fluid"></div>
+                            <div class="col-6"><img src="images/portfolio-5.png" alt="" class="img-fluid"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="container py-5">
+                <h2 class="fs-2 fw-bold text-center">Get in Touch</h2>
+                <div class="row g-3 justify-content-center">
+                    <div class="col-lg-4">
+                        <form action="">
+                            <input type="text" placeholder="Your Name" class="form-control mb-3">
+                            <input type="email" placeholder="Your Email" class="form-control mb-3">
+                            <input type="text" placeholder="Subject" class="form-control mb-3">
+                            <textarea name="" id="" rows="5" placeholder="Your Message" class="form-control mb-3"></textarea>
+                            <button class="btn btn-warning text-white">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="col-lg-4">
+                        <h3 class="fs-3 fw-bold">Contact Information</h3>
+                        <p><i class="bi bi-envelope me-1"></i>alexis@gmail.com</p>
+                        <p><i class="bi bi-telephone me-1"></i>(6012) 345-6789</p>
+                        <p><i class="bi bi-geo-alt me-1"></i>Penang, Malaysia</p>
+                        <h3 class="fs-3 fw-bold">Follow Me</h3>
+                        <button class="btn btn-outline-primary" type="button"><i class="bi bi-github"></i></button>
+                        <button class="btn btn-outline-primary" type="button"><i class="bi bi-linkedin"></i></button>
+                        <button class="btn btn-outline-primary" type="button"><i class="bi bi-twitter"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="text-white bg-dark">
+        <div class="container py-3">
+            <p class="text-center mb-0">© 2024 Alexis Tan. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
