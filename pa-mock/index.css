@@ -1,0 +1,46 @@
+/*button*/
+#View {
+    background-color: rgb(255, 137, 2);
+    color: white;
+}
+/*sec-container*/
+#sec-container {
+    display: flex;
+    gap: 30px;
+}
+/*circle-Intro*/
+.Intro {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+   overflow: hidden;
+    
+}
+img {
+    width: 100%;
+    height: 100%;
+    
+}
+.sec-2 {
+    display: flex;
+    justify-content: center;
+    
+}
+
+/* icon */
+#git {
+    font-size: xx-large;
+}
+#linked {
+    font-size: xx-large;
+}
+#bird {
+    font-size: xx-large;
+}
+/* Get in touch flex */
+.sec-3 {
+    display: flex;
+    gap: 50px ;
+    justify-content: center;
+}
